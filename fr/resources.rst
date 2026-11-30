@@ -16,4 +16,6 @@ Ressources
 	* NTX Affiche (`2025 <https://drive.google.com/file/d/0B7bjjfpwAk4aUUcwdEtNVFY4cFU>`_)
 	* NTX `Guide de style de la marque <https://docs.google.com/presentation/d/1xNXv7ON4FOxRFW83Pzula3hCS6Y9NqCE59DRBggDWsc>`_
 
+	Pour la recherche sur les ultrasons focalisés, consultez la `TUS Paper Archive <https://neuroharmonics.com/tus-archive>`_ (en anglais), hébergée par NeuroHarmonics, qui développe un appareil de neuromodulation par ultrasons.
+
 	Pour les ressources liées à la neurotechnologie, consultez `NeuroTechX Education <https://neurotechx.org/education>`_.
